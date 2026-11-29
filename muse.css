@@ -110,3 +110,43 @@ button {
   padding: 8px 20px;
   margin-top: 12px;
 }
+/* profiles */
+.profile {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background-color: white;
+  border: 1px solid var(--primary);
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.profile img {
+  width: 160px;
+  height: 200px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+/* fashion trends table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+caption {
+  padding: 10px;
+  font-weight: bold;
+}
+
+th {
+  background-color: var(--primary);
+  text-align: left;
+}
+
+th,
+td {
+  border: 1px solid var(--text);
+  padding: 10px;
+}
