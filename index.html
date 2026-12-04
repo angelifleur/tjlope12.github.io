@@ -1,16 +1,25 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>The Muse Index</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <meta name="description" content="Explore The Muse Index, a digital fashion and beauty archive featuring style icons, fashion trends, tutorials, and inspiration.">
+
+  <meta name="keywords" content="fashion, beauty, celebrity style, trends, makeup tutorials, moodboard">
+
+  <title>The Muse Index | Home</title>
   <link rel="stylesheet" href="muse.css">
 </head>
+
 <body>
 
   <header>
     <h1>The Muse Index</h1>
     <p>A digital fashion and beauty archive</p>
-    <nav>
+
+    <nav aria-label="Main navigation">
       <a href="index.html">Home</a>
       <a href="profiles.html">Profiles</a>
       <a href="fashion.html">Fashion Trends</a>
@@ -21,67 +30,177 @@
 
   <main>
 
+    <section id="welcome">
+
+      <h2>Welcome to The Muse Index</h2>
+
+      <p>
+        Welcome to The Muse Index, a digital archive dedicated to the
+        fashion, beauty, and personal styles that influence today's
+        pop culture! 
+      </p>
+
+      <p>
+        Discover the style icons behind some of today's most recognizable
+        trends, explore fashion in different eras, and find
+        inspiration through curated outfits, hairstyles, and beauty looks.
+      </p>
+
+      <p>
+        For more fashion and style inspiration, visit
+        <a href="https://www.vogue.com" target="_blank" rel="noopener">
+          Vogue
+        </a>.
+      </p>
+
+    </section>
+
     <section id="spotlight">
-      <img src="haileybiebercover.jpeg" alt="Hailey Bieber applying lip gloss in a white fur hat">
+
+      <img src="images/haileybiebercover.jpeg" alt="Hailey Bieber applying lip gloss while wearing a white fur hat">
+
       <div>
+
         <h2>Muse of the Month: Hailey Bieber</h2>
-        <p>Clean girl glow, glazed skin, and effortless beauty.</p>
-        <a class="button" href="profiles.html">View profile</a>
+
+        <p>
+          Known for popularizing "Glazed Skin" and signature beauty looks,
+          Hailey Bieber has become one of the most recognizable influences
+          in modern fashion. Her beauty style is often associated with glass skin and a natural makeup look. 
+          Explore some of her most recognizable looks and discover
+          how her aesthetic continues to influence everyday trends.
+
+        </p>
+
+        <a class="button" href="profiles.html">View Profile</a>
+
       </div>
+
     </section>
 
     <section id="trending">
+
       <h2>Trending Looks</h2>
+
+      <p>
+        Explore some of the fashion and beauty aesthetics that continue
+        to inspire outfits, hairstyles, and everyday styling.
+      </p>
+
       <div class="card">
-        <h3>Glazed donut look</h3>
-        <p>Dewy, glossy makeup.</p>
+
+        <img class="card-image"
+             src="images/glassskin.webp"
+             alt="Glowing makeup look with glossy skin">
+
+        <h3>Glazed Donut Skin</h3>
+
+        <p>
+          A dewy, beauty aesthetic composed of glass skin, glossy lips,
+          and subtle, natural makeup. The look focuses on a fresh, radiant finish, also popularized by Hailey Bieber.
+        </p>
+
       </div>
+
       <div class="card">
-        <h3>Y2K resurgence</h3>
-        <p>Low-rise mini skirts and baby tees.</p>
+
+        <img class="card-image"
+             src="images/y2kfashion.webp"
+             alt="Early 2000s inspired fashion outfit">
+
+        <h3>Y2K Fashion</h3>
+
+        <p>
+          Inspired by early-2000s pop culture, this revival brings
+          back baby tees, mini skirts, and abstract accessories.
+        </p>
+
       </div>
+
       <div class="card">
-        <h3>Bold bangs</h3>
-        <p>Curtain bangs and wispy fringe.</p>
+
+        <img class="card-image"
+             src="images/bangs.webp"
+             alt="Hairstyle featuring soft bangs">
+
+        <h3>Bangs</h3>
+
+        <p>
+          Curtain bangs or a wispy fringe offer a statement, or to change up a hairstyle. Different styling
+          techniques create a variety of looks.
+        </p>
+
       </div>
-      <div class="card">
-        <h3>Layering</h3>
-        <p>textures mesh well.</p>
-      </div>
+
     </section>
 
     <section id="teasers">
+
       <div class="teaser">
+
         <h2>Tutorial of the Week</h2>
-        <p>Learn the soft glam makeup look.</p>
+
+        <p>
+          Discover makeup techniques and learn how to recreate
+          popular beauty trends through step-by-step tutorials!
+        </p>
+
+        <a href="beauty.html">Explore Beauty and Tutorials</a>
+
       </div>
+
       <div class="teaser">
+
         <h2>Moodboard</h2>
-        <p>Saved outfits, colors, and hair inspiration.</p>
+
+        <p>
+          Explore a curated collection of outfits, colors, accessories,
+          and beauty inspiration throughout different aesthetics!
+        </p>
+
+        <a href="moodboard.html">Explore the Moodboard</a>
+
       </div>
+
     </section>
 
   </main>
 
   <footer>
-    <h2>Styled by You</h2>
-    <p>Give feedback and suggest an icon you want highlighted as a profile.</p>
-    <form action="#" method="post">
-      <label for="name">Your name</label>
-      <input type="text" id="name" name="name">
 
-      <label for="email">Email (optional)</label>
-      <input type="email" id="email" name="email">
+    <section id="styled-by-you">
 
-      <label for="icon">Icon you want highlighted</label>
-      <input type="text" id="icon" name="icon">
+      <h2>Styled by You</h2>
 
-      <label for="feedback">Your feedback</label>
-      <textarea id="feedback" name="feedback" rows="4"></textarea>
+      <p>
+        Have a favorite style icon or a fashion trend you think stands out? Share your style and feedback with us!
+      </p>
 
-      <button type="submit">Send it in</button>
-    </form>
-    <p>&copy; 2026 The Muse Index. Photo credit:https://www.vogue.com/article/hailey-biebers-rhode-map-to-expansion</p>
+      <form action="#" method="post">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="email">Email (optional)</label>
+        <input type="email" id="email" name="email">
+
+        <label for="icon">Icon you want highlighted</label>
+        <input type="text" id="icon" name="icon">
+
+        <label for="feedback">Your feedback</label>
+        <textarea id="feedback" name="feedback" rows="4"></textarea>
+
+        <button type="submit">Send It In</button>
+
+      </form>
+
+    </section>
+
+    <p>Questions or ideas? Email us at
+      <a href="mailto:youremail@asu.edu">tjlope12@asu.edu</a>
+    </p>
+
+    <p>&copy; 2026 The Muse Index. Photo credits: vogue.com / instagram.com </p>
+
   </footer>
 
 </body>

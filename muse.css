@@ -12,13 +12,16 @@ body {
   background-color: var(--background);
   color: var(--text);
   font-family: Arial, Helvetica, sans-serif;
+  font-size: 1.05em;
+  line-height: 1.6;
   margin: 0;
 }
 
+/* header */
 header {
   background-color: var(--primary);
   text-align: center;
-  padding: 20px;
+  padding: 20px 20px 0 20px;
 }
 
 header h1 {
@@ -26,14 +29,29 @@ header h1 {
   margin: 0;
 }
 
+nav {
+  background-color: var(--accent);
+  margin: 16px -20px 0 -20px;
+  padding: 4px 0;
+}
+
 nav a {
   color: var(--text);
   text-decoration: none;
   padding: 10px 14px;
+  display: inline-block;
 }
 
 nav a:hover {
-  background-color: var(--accent);
+  background-color: var(--secondary);
+}
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus {
+  outline: 3px solid var(--text);
+  outline-offset: 2px;
 }
 
 main {
@@ -42,10 +60,51 @@ main {
   padding: 20px;
 }
 
+h2,
+h3,
+h4 {
+  font-family: Georgia, serif;
+}
+
+main h2 {
+  border-bottom: 3px solid var(--primary);
+  padding-bottom: 6px;
+}
+
+main a {
+  color: var(--text);
+  font-weight: bold;
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+}
+
+/* Photo boxes  */
+.img-box {
+  width: 100%;
+  height: 150px;
+  box-sizing: border-box;
+  border: 3px solid var(--primary);
+  background-color: var(--accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* home */
+#welcome {
+  background-color: var(--secondary);
+  padding: 5px 20px;
+}
+
 #spotlight {
   display: flex;
   gap: 24px;
   align-items: center;
+  background-color: var(--accent);
+  padding: 20px;
+  margin: 24px 0;
 }
 
 #spotlight img {
@@ -53,8 +112,10 @@ main {
   height: 400px;
   object-fit: cover;
   object-position: center top;
+  border: 3px solid var(--primary);
 }
 
+/* buttons */
 .button {
   background-color: var(--primary);
   color: var(--text);
@@ -63,31 +124,151 @@ main {
   border: 1px solid var(--text);
 }
 
+.button:hover {
+  background-color: var(--background);
+}
+
+/* cards */
 .card {
   display: inline-block;
   width: 190px;
   vertical-align: top;
-  background-color: white;
-  border: 1px solid var(--primary);
+  background-color: var(--secondary);
+  border-top: 6px solid var(--primary);
   padding: 10px;
   margin: 6px;
 }
 
-.teaser {
-  background-color: var(--secondary);
-  padding: 15px;
-  margin-top: 15px;
+.card h3,
+.card h4 {
+  margin: 10px 0 4px 0;
 }
 
+.card p {
+  margin: 0;
+  font-size: 0.95em;
+}
+
+/* home pg*/
+#teasers {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.teaser {
+  flex: 1;
+  background-color: var(--accent);
+  padding: 15px;
+}
+
+.teaser:nth-of-type(2) {
+  background-color: var(--accent);
+}
+
+/* profiles */
+.profile {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background-color: var(--secondary);
+  border-left: 10px solid var(--primary);
+  padding: 15px;
+  margin-bottom: 15px;
+}
+
+.profile img,
+.profile .img-box {
+  width: 160px;
+  height: 200px;
+  flex-shrink: 0;
+}
+
+.profile img {
+  object-fit: cover;
+  object-position: center top;
+  border: 3px solid var(--primary);
+}
+
+/* fashion trends table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--background);
+}
+
+caption {
+  padding: 10px;
+  font-weight: bold;
+}
+
+th {
+  background-color: var(--primary);
+  text-align: left;
+}
+
+tr:nth-child(even) td {
+  background-color: var(--secondary);
+}
+
+th,
+td {
+  border: 1px solid var(--text);
+  padding: 10px;
+}
+
+/* beauty */
+video {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: 360px;
+  box-sizing: border-box;
+  border: 3px solid var(--primary);
+  background-color: var(--accent);
+  margin-bottom: 10px;
+}
+
+/* moodboard */
+.tiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+
+.tile .img-box {
+  height: 190px;
+}
+
+.tile:nth-of-type(3n+1) .img-box {
+  background-color: var(--primary);
+}
+
+.tile:nth-of-type(3n+2) .img-box {
+  background-color: var(--secondary);
+}
+
+.tile p {
+  margin: 4px 0;
+  text-align: center;
+}
+
+/* footer */
 footer {
   background-color: var(--primary);
   padding: 20px;
   text-align: center;
 }
 
+footer a {
+  color: var(--text);
+  font-weight: bold;
+}
+
 form {
   max-width: 400px;
-  margin: 0 auto;
+  margin: 0 auto 20px auto;
   text-align: left;
 }
 
@@ -101,6 +282,7 @@ textarea {
   width: 100%;
   box-sizing: border-box;
   padding: 6px;
+  font-family: inherit;
 }
 
 button {
@@ -109,44 +291,66 @@ button {
   border: 1px solid var(--text);
   padding: 8px 20px;
   margin-top: 12px;
-}
-/* profiles */
-.profile {
-  display: flex;
-  gap: 20px;
-  align-items: center;
-  background-color: white;
-  border: 1px solid var(--primary);
-  padding: 15px;
-  margin-bottom: 15px;
+  font-size: 1em;
+  cursor: pointer;
 }
 
-.profile img {
-  width: 160px;
+button:hover {
+  background-color: var(--secondary);
+}
+
+/* Photos inside cards and moodboard tiles */
+.card img,
+.card-image {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
   height: 200px;
   object-fit: cover;
-  object-position: center top;
+  border: 3px solid var(--primary);
 }
 
-/* fashion trends table */
-table {
+.tile img {
+  display: block;
+  box-sizing: border-box;
   width: 100%;
-  border-collapse: collapse;
-  background-color: white;
+  height: 190px;
+  object-fit: cover;
+  border: 3px solid var(--primary);
 }
 
-caption {
-  padding: 10px;
-  font-weight: bold;
-}
+/* Small screens */
+@media (max-width: 700px) {
+  #spotlight,
+  .profile,
+  #teasers {
+    flex-direction: column;
+  }
 
-th {
-  background-color: var(--primary);
-  text-align: left;
-}
+  .tiles {
+    grid-template-columns: repeat(2, 1fr);
+  }
 
-th,
-td {
-  border: 1px solid var(--text);
-  padding: 10px;
+  #spotlight img {
+    width: 100%;
+    height: 320px;
+  }
+
+  .card {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 6px 0;
+  }
+
+  .card img,
+  .card-image {
+    height: 220px;
+  }
+
+  .profile img,
+  .profile .img-box {
+    width: 100%;
+    max-width: 320px;
+    height: 320px;
+  }
 }
